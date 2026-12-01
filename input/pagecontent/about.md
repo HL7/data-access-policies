@@ -1,7 +1,7 @@
 
 You can download:
 
-- [this entire guide](full-ig.zip),
+- [this entire guide](../full-ig.zip),
 - the definition resources in [json](../definitions.json.zip), [xml](../definitions.xml.zip), or [ttl](../definitions.ttl.zip)
 - the example resources in [json](../examples.json.zip), [xml](../examples.xml.zip) or [ttl](../examples.ttl.zip) format.
   

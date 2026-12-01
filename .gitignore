@@ -23,3 +23,5 @@ Thumbs.db
 ################
 *.bak
 /FHIR-dap.xml
+/*.sh
+/*.bat
